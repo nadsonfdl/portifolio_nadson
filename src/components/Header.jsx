@@ -85,10 +85,17 @@ export default function Header() {
             className="group flex items-center gap-3"
           >
             <svg width="25" height="25" viewBox="0 0 512 512" aria-hidden="true" className="flex-shrink-0">
+              <defs>
+                <linearGradient id="goldN" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stopColor="#b07d22" />
+                  <stop offset="45%" stopColor="#fff1c9" />
+                  <stop offset="100%" stopColor="#c0902f" />
+                </linearGradient>
+              </defs>
               <path
                 d="M160 362 V150 L352 362 V150"
                 fill="none"
-                stroke="var(--accent)"
+                stroke="url(#goldN)"
                 strokeWidth="76"
                 strokeLinejoin="bevel"
               />

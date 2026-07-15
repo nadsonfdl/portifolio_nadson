@@ -17,7 +17,7 @@ export default function HeroActions({ className = '' }) {
     <div className={`flex flex-wrap items-center gap-x-6 gap-y-4 ${className}`}>
       <a
         href="#projects"
-        className="group inline-flex items-center gap-3 rounded-full bg-[var(--accent)] px-6 py-3 text-sm font-semibold text-[var(--ink)] transition-colors duration-300 hover:bg-[var(--accent-soft)]"
+        className="gold-metal group inline-flex items-center gap-3 rounded-full px-6 py-3 text-sm font-semibold"
       >
         Ver projetos
         <ArrowRight

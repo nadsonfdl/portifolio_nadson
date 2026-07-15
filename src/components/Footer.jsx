@@ -27,7 +27,7 @@ export default function Footer() {
               <a
                 href={profile.resume}
                 download
-                className="group inline-flex items-center gap-2.5 rounded-full bg-[var(--accent)] px-6 py-3 text-sm font-semibold text-[var(--ink)] transition-colors duration-300 hover:bg-[var(--accent-soft)]"
+                className="gold-metal group inline-flex items-center gap-2.5 rounded-full px-6 py-3 text-sm font-semibold"
               >
                 <Download size={17} strokeWidth={1.75} aria-hidden="true" />
                 Baixar currículo
