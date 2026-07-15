@@ -198,6 +198,23 @@
   background-size: 3px 3px;
 }
 
+/* ---- Partículas douradas do Hero (drift lento + leve variação de brilho) ---- */
+@keyframes hero-particle-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: var(--po, 0.2);
+  }
+  50% {
+    transform: translate3d(var(--px, 0), var(--py, -12px), 0);
+    opacity: calc(var(--po, 0.2) * 1.5);
+  }
+}
+.hero-particle {
+  animation: hero-particle-float var(--pd, 24s) ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
 /* ---- Respeito a prefers-reduced-motion ---- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

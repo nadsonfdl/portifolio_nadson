@@ -1,52 +1,51 @@
 /**
- * Otimização da imagem do Hero.
+ * Otimização do retrato do Hero.
  *
- * Gera variantes AVIF/WebP/PNG a partir da foto de origem, em larguras
- * responsivas, dentro de /public/images.
+ * Gera o retrato principal (WebP + PNG) a partir da foto de origem, aplicando
+ * trim() para remover a margem transparente/branca ao redor da pessoa — assim
+ * a figura fica bem aproveitada no layout, sem crop de CSS.
  *
  * Como usar ao trocar a foto:
- *   1. Coloque a nova imagem (de preferência um retrato vertical em alta
- *      resolução, fundo transparente) em: design-assets/nadson-source.png
- *      (ou ajuste a constante SOURCE abaixo).
+ *   1. Coloque a nova imagem (retrato meio-corpo, fundo transparente) em:
+ *      design-assets/nadson-hero.png
  *   2. Rode:  npm run images
- *   3. Os arquivos public/images/nadson-hero-*.{webp,png} são recriados.
+ *   3. Gera public/images/nadson-hero.{webp,png} e imprime as dimensões finais
+ *      — ajuste width/height em src/components/hero/HeroPortrait.jsx se quiser
+ *      zerar qualquer layout shift.
  *
- * A pasta design-assets/ NÃO é publicada (fica fora de public/), então a
- * imagem de origem em alta resolução não é enviada no build.
- * Não faz upscaling: se a origem for menor que a largura alvo, ela é ignorada.
+ * A pasta design-assets/ NÃO é publicada; a origem em alta resolução não vai
+ * para o build.
  */
 import sharp from 'sharp'
-import { existsSync } from 'node:fs'
+import { existsSync, mkdirSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 
 const root = path.dirname(fileURLToPath(new URL('.', import.meta.url)))
 
-// Primeira origem que existir é usada.
-const CANDIDATES = ['design-assets/nadson-source.png', 'design-assets/nadson-original.jpg']
+const CANDIDATES = ['design-assets/nadson-hero.png', 'public/images/nadson-hero.png']
 const SOURCE = CANDIDATES.map(p => path.join(root, p)).find(existsSync)
 
 if (!SOURCE) {
-  console.error('[images] Nenhuma imagem de origem encontrada em:', CANDIDATES.join(', '))
+  console.error('[images] Origem não encontrada. Coloque a foto em: design-assets/nadson-hero.png')
   process.exit(1)
 }
 
 const OUT = path.join(root, 'public/images')
-const WIDTHS = [768] // largura de exibição do Hero (sem upscaling da origem 768²)
-const BASENAME = 'nadson-hero'
+mkdirSync(OUT, { recursive: true })
 
-const meta = await sharp(SOURCE).metadata()
-console.log(`[images] origem: ${path.relative(root, SOURCE)} (${meta.width}x${meta.height})`)
+const MAX_HEIGHT = 1100 // altura de exibição suficiente para o Hero (sem upscaling)
 
-for (const width of WIDTHS) {
-  if (meta.width && width > meta.width) {
-    console.log(`[images] pulando ${width}px (maior que a origem, evita upscaling)`)
-    continue
-  }
-  const base = sharp(SOURCE).resize({ width, withoutEnlargement: true })
-  await base.clone().webp({ quality: 80 }).toFile(path.join(OUT, `${BASENAME}-${width}.webp`))
-  await base.clone().png({ compressionLevel: 9, quality: 82 }).toFile(path.join(OUT, `${BASENAME}-${width}.png`))
-  console.log(`[images] gerado ${BASENAME}-${width}.{webp,png}`)
-}
+// trim() remove a borda transparente/uniforme; resize limita a altura.
+const base = sharp(SOURCE)
+  .trim()
+  .resize({ height: MAX_HEIGHT, fit: 'inside', withoutEnlargement: true })
 
-console.log('[images] concluído.')
+await base.clone().webp({ quality: 82 }).toFile(path.join(OUT, 'nadson-hero.webp'))
+await base.clone().png({ compressionLevel: 9, quality: 84 }).toFile(path.join(OUT, 'nadson-hero.png'))
+
+const meta = await sharp(path.join(OUT, 'nadson-hero.png')).metadata()
+console.log(`[images] origem: ${path.relative(root, SOURCE)}`)
+console.log(`[images] gerado public/images/nadson-hero.{webp,png}`)
+console.log(`[images] dimensões finais (após trim): ${meta.width}x${meta.height}`)
+console.log(`[images] → em HeroPortrait.jsx use width="${meta.width}" height="${meta.height}" para zerar CLS.`)

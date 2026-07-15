@@ -2,7 +2,8 @@ import { useRef } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowDown } from 'lucide-react'
 import { profile } from '../../data/portfolio'
-import HeroPhoto from './HeroPhoto'
+import HeroPortrait from './HeroPortrait'
+import HeroParticles from './HeroParticles'
 import HeroMarquee from './HeroMarquee'
 import HeroActions from './HeroActions'
 import LocationBadge from './LocationBadge'
@@ -32,6 +33,9 @@ export default function Hero() {
         <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_62%,rgba(0,0,0,0.45))]" />
       </div>
 
+      {/* Partículas douradas — camada de fundo, atrás do conteúdo */}
+      <HeroParticles />
+
       {/* Título semântico para leitores de tela e SEO (o visual é o marquee) */}
       <h1 className="sr-only">
         {profile.name} — {profile.roleShort}
@@ -53,7 +57,7 @@ export default function Hero() {
 
           {/* Fotografia dominante — mobile: em fluxo · desktop: coluna direita */}
           <div className="order-2 flex min-h-[44vh] flex-1 items-end justify-center lg:order-2 lg:col-start-2 lg:min-h-0 lg:h-full">
-            <HeroPhoto scrollRef={sectionRef} />
+            <HeroPortrait scrollRef={sectionRef} />
           </div>
 
           {/* Texto: frase de apoio + ações + localização — desktop: coluna esquerda */}
