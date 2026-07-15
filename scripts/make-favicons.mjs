@@ -1,5 +1,6 @@
 /**
- * Gera os PNGs do favicon a partir do monograma da marca (public/favicon.png).
+ * Gera os PNGs do favicon a partir do monograma da marca.
+ * Origem (não publicada): design-assets/favicon-source.png
  * Rode:  npm run favicons
  */
 import sharp from 'sharp'
@@ -7,7 +8,7 @@ import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 
 const root = path.dirname(fileURLToPath(new URL('.', import.meta.url)))
-const source = path.join(root, 'public/favicon.png')
+const source = path.join(root, 'design-assets/favicon-source.png')
 
 const targets = [
   { file: 'favicon-16x16.png', size: 16 },
