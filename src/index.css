@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-bg: #050505;
+    --color-bg-card: #0e0e0e;
+    --color-accent: #00e5ff;
+    --color-accent-2: #38bdf8;
+    --color-accent-3: #7c3aed;
+    --color-orange: var(--color-accent);
+    --color-title: rgba(255,255,255,0.95);
+    --color-desc: rgba(230,246,255,0.72);
+    --color-sub: rgba(230,246,255,0.48);
+    --color-disable: rgba(255,255,255,0.2);
+    --color-border: rgba(148,213,255,0.12);
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-title);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: var(--color-orange);
+    color: #fff;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #050505; }
+::-webkit-scrollbar-thumb { background: var(--color-accent); border-radius: 2px; }
+
+/* Noise texture overlay */
+.noise::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.04;
+}
+
+/* Marquee animation */
+@keyframes marquee-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes marquee-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
+.marquee-track-left {
+  animation: marquee-left 20s linear infinite;
+}
+.marquee-track-right {
+  animation: marquee-right 24s linear infinite;
+}
+
+/* JetBrains mono for code-like elements */
+.font-mono-custom {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Line separator */
+.line-sep {
+  width: 100%;
+  height: 1px;
+  background: var(--color-border);
+}
+
+/* Bento grid hover video */
+.project-card-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.project-card:hover .project-card-video {
+  opacity: 0.3;
+}
+
+/* Glow effects */
+.glow-orange {
+  box-shadow: 0 0 80px rgba(0, 229, 255, 0.14);
+}
+
+/* Text gradient */
+.text-gradient-orange {
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Hero parallax canvas */
+canvas#hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
