@@ -30,22 +30,22 @@ export default function HeroPortrait({ scrollRef }) {
       transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1], delay: 0.15 }}
       className="relative flex h-full w-full items-end justify-center lg:justify-end"
     >
-      {/* Halo radial dourado — profundidade, sem neon */}
+      {/* Halo radial dourado difuso — profundidade orgânica, sem neon */}
       <div
         aria-hidden="true"
-        className="absolute bottom-[22%] left-1/2 h-[58%] w-[88%] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(217,164,65,0.16),transparent_62%)] blur-3xl lg:left-auto lg:right-[2%] lg:w-[74%] lg:translate-x-0"
+        className="absolute bottom-[20%] left-1/2 h-[66%] w-[96%] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(217,164,65,0.15),transparent_60%)] blur-[80px] lg:left-auto lg:right-[4%] lg:w-[80%] lg:translate-x-0"
       />
 
-      {/* Anel fino atrás da figura */}
+      {/* Anel fino — muito sutil e com bordas suavizadas (sem "círculo artificial") */}
       <div
         aria-hidden="true"
-        className="absolute bottom-[24%] left-1/2 aspect-square w-[82%] max-w-[440px] -translate-x-1/2 rounded-full border border-[rgba(217,164,65,0.15)] lg:left-auto lg:right-[5%] lg:w-[68%] lg:translate-x-0"
+        className="absolute bottom-[26%] left-1/2 aspect-square w-[90%] max-w-[500px] -translate-x-1/2 rounded-full border border-[rgba(217,164,65,0.09)] [mask-image:linear-gradient(to_bottom,transparent,#000_32%,#000_70%,transparent)] lg:left-auto lg:right-[3%] lg:w-[74%] lg:translate-x-0"
       />
 
       {/* Sombra de chão — aterra a figura */}
       <div
         aria-hidden="true"
-        className="absolute bottom-[3%] left-1/2 h-[9%] w-[60%] -translate-x-1/2 rounded-[999px] bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.6),transparent_70%)] blur-xl lg:left-auto lg:right-[8%] lg:translate-x-0"
+        className="absolute bottom-[2%] left-1/2 h-[8%] w-[58%] -translate-x-1/2 rounded-[999px] bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.6),transparent_72%)] blur-xl lg:left-auto lg:right-[10%] lg:translate-x-0"
       />
 
       <img
@@ -56,7 +56,7 @@ export default function HeroPortrait({ scrollRef }) {
         alt="Nadson Fernandes, Analista de Sistemas e Integrações"
         fetchPriority="high"
         decoding="async"
-        className="relative z-10 h-auto w-auto max-w-full object-contain object-bottom drop-shadow-[0_22px_40px_rgba(0,0,0,0.5)] max-h-[62vh] sm:max-h-[70vh] lg:max-h-[78vh]"
+        className="relative z-10 h-auto w-auto max-w-full object-contain object-bottom drop-shadow-[0_24px_44px_rgba(0,0,0,0.5)] max-h-[64vh] sm:max-h-[74vh] lg:max-h-[88vh]"
       />
 
       {/* Feather inferior: integra a base ao fundo do Hero */}

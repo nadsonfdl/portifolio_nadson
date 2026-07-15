@@ -7,7 +7,6 @@ import HeroParticles from './HeroParticles'
 import HeroBottomRibbon from './HeroBottomRibbon'
 import HeroActions from './HeroActions'
 import LocationBadge from './LocationBadge'
-import RoleBadge from './RoleBadge'
 
 const fadeUp = {
   hidden: { opacity: 0, y: 22 },
@@ -29,69 +28,67 @@ export default function Hero() {
     >
       {/* Fundo: vinheta discreta, sem grid neon */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-0 bg-[radial-gradient(120%_80%_at_70%_-5%,rgba(217,164,65,0.07),transparent_60%)]" />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_62%,rgba(0,0,0,0.45))]" />
+        <div className="absolute inset-0 bg-[radial-gradient(120%_80%_at_72%_-5%,rgba(217,164,65,0.08),transparent_58%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_60%,rgba(0,0,0,0.5))]" />
       </div>
 
       {/* Partículas douradas — camada de fundo, atrás do conteúdo */}
       <HeroParticles />
 
-      {/* Título semântico para leitores de tela e SEO (o visual é o marquee) */}
-      <h1 className="sr-only">
-        {profile.name} — {profile.roleShort}
-      </h1>
-
       {/* Composição principal */}
       <div className="relative z-10 mx-auto flex w-full max-w-[1500px] flex-1 flex-col px-6 md:px-10">
-        <div className="relative flex flex-1 flex-col lg:grid lg:grid-cols-2 lg:items-center lg:gap-10">
-          {/* Cargo/áreas — mobile: topo · desktop: sobreposto no canto sup. direito */}
-          <motion.div
-            variants={fadeUp}
-            initial="hidden"
-            animate="show"
-            custom={0.9}
-            className="order-1 mb-6 lg:absolute lg:right-0 lg:top-4 lg:z-20 lg:mb-0"
-          >
-            <RoleBadge className="lg:items-end lg:text-right" />
-          </motion.div>
-
-          {/* Fotografia dominante — mobile: em fluxo · desktop: coluna direita */}
-          <div className="order-2 flex min-h-[44vh] flex-1 items-end justify-center lg:order-2 lg:col-start-2 lg:min-h-0 lg:h-full">
+        <div className="relative flex flex-1 flex-col lg:grid lg:grid-cols-[1.02fr_0.98fr] lg:items-stretch lg:gap-8">
+          {/* Fotografia — mobile: em fluxo · desktop: coluna direita, colada à base */}
+          <div className="order-2 flex min-h-[42vh] flex-1 items-end justify-center lg:order-2 lg:col-start-2 lg:min-h-0 lg:h-full lg:items-end lg:justify-end">
             <HeroPortrait scrollRef={sectionRef} />
           </div>
 
-          {/* Texto: frase de apoio + ações + localização — desktop: coluna esquerda */}
-          <div className="order-3 mt-8 flex flex-col lg:order-1 lg:col-start-1 lg:row-start-1 lg:mt-0 lg:justify-center lg:self-stretch lg:py-10">
-            <motion.p
+          {/* Bloco de texto — desktop: coluna esquerda, centralizado verticalmente */}
+          <div className="order-1 flex flex-col lg:order-1 lg:col-start-1 lg:row-start-1 lg:justify-center lg:self-stretch lg:py-8">
+            {/* Label FOCO + linha dourada */}
+            <motion.div
               variants={fadeUp}
               initial="hidden"
               animate="show"
-              custom={1.05}
-              className="max-w-xl text-lg font-medium leading-snug text-[var(--text)] md:text-xl lg:max-w-[26rem] lg:text-[1.4rem]"
+              custom={0.85}
+              className="mb-6 flex items-center gap-4 lg:mb-8"
+            >
+              <span className="eyebrow">Foco</span>
+              <span className="h-px w-12 bg-[rgba(217,164,65,0.55)]" aria-hidden="true" />
+            </motion.div>
+
+            {/* Headline principal (h1) */}
+            <motion.h1
+              variants={fadeUp}
+              initial="hidden"
+              animate="show"
+              custom={0.95}
+              className="max-w-[34rem] text-[2.1rem] font-medium leading-[1.08] tracking-tight text-[var(--text)] sm:text-5xl lg:text-[clamp(2.6rem,3.7vw,3.5rem)]"
             >
               {profile.heroSupport}
-            </motion.p>
+            </motion.h1>
 
+            {/* Texto de apoio */}
             <motion.p
               variants={fadeUp}
               initial="hidden"
               animate="show"
-              custom={1.12}
-              className="measure mt-4 text-sm leading-relaxed text-[var(--muted)] md:text-base"
+              custom={1.08}
+              className="mt-6 max-w-md text-base leading-relaxed text-[var(--muted)] md:text-lg"
             >
               {profile.heroSecondary}
             </motion.p>
 
-            <motion.div variants={fadeUp} initial="hidden" animate="show" custom={1.18}>
-              <HeroActions className="mt-7" />
+            <motion.div variants={fadeUp} initial="hidden" animate="show" custom={1.2}>
+              <HeroActions className="mt-8" />
             </motion.div>
 
             <motion.div
               variants={fadeUp}
               initial="hidden"
               animate="show"
-              custom={1.3}
-              className="mt-8 flex items-center gap-6 lg:mt-12"
+              custom={1.32}
+              className="mt-8 flex items-center gap-6 lg:mt-10"
             >
               <LocationBadge />
 

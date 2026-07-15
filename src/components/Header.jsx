@@ -82,9 +82,9 @@ export default function Header() {
             href="#home"
             onClick={closeMenu}
             aria-label="Nadson Fernandes — início"
-            className="group flex items-center gap-2.5"
+            className="group flex items-center gap-3"
           >
-            <svg width="22" height="22" viewBox="0 0 512 512" aria-hidden="true" className="flex-shrink-0">
+            <svg width="25" height="25" viewBox="0 0 512 512" aria-hidden="true" className="flex-shrink-0">
               <path
                 d="M160 362 V150 L352 362 V150"
                 fill="none"

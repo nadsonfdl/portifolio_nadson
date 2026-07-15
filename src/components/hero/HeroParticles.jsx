@@ -14,7 +14,7 @@ function useParticleCount() {
   useEffect(() => {
     const compute = () => {
       const w = window.innerWidth
-      setCount(w < 640 ? 16 : w < 1024 ? 30 : 48)
+      setCount(w < 640 ? 12 : w < 1024 ? 22 : 36)
     }
     compute()
     window.addEventListener('resize', compute)
@@ -38,8 +38,8 @@ export default function HeroParticles() {
       Array.from({ length: count }).map((_, i) => ({
         left: rng(i, 1) * 100,
         top: rng(i, 2) * 100,
-        size: rng(i, 3) < 0.14 ? 3 + rng(i, 4) : 1 + rng(i, 5) * 1.6,
-        opacity: 0.14 + rng(i, 6) * 0.26,
+        size: rng(i, 3) < 0.1 ? 2.6 + rng(i, 4) : 1 + rng(i, 5) * 1.4,
+        opacity: 0.1 + rng(i, 6) * 0.18,
         duration: 13 + rng(i, 7) * 12,
         delay: -14 * rng(i, 8),
         dx: (rng(i, 9) - 0.5) * 44,
