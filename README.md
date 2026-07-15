@@ -116,9 +116,42 @@ Aliases retrocompatíveis (`--color-*`) mantêm componentes antigos alinhados à
 
 ---
 
-## Pendências de conteúdo
+## Como adicionar um novo projeto
 
-- Currículo: colocar o PDF em `public/curriculo-nadson-fernandes.pdf`
-  (o botão “Baixar currículo” já aponta para esse caminho).
-- SEO: trocar o domínio de exemplo em `index.html` (canonical, `og:url`, `og:image`)
-  pela URL final do deploy.
+1. Edite `src/data/portfolio.js` → `featuredProjects` (ou `secondaryProjects`).
+2. Campos: `id`, `category`, `title`, `summary`, `tech[]`, `role`, `caseStudy`.
+3. Mockup do projeto: coloque `public/images/projects/<id>.webp` (16:10). Sem imagem,
+   um placeholder editorial é exibido automaticamente.
+4. Estudo de caso: adicione uma entrada em `caseStudies` com o mesmo `id` e aponte
+   `caseStudy: '<id>'` no projeto.
+
+## Pendências / validação antes de publicar
+
+**Textos a validar com o Nadson**
+- Descrição dos cargos e a divisão de datas da timeline (`experienceTimeline`).
+- Bullets de responsabilidade do cargo atual.
+
+**Métricas a comprovar**
+- `3+ anos`, `200+ avaliações`, `4,66/5` — confirmar.
+- 4ª métrica (ex: nº de sistemas/implantações) — omitida por falta de número real.
+- Resultados do estudo de caso Guta IA — hoje qualitativos; confirmar.
+
+**Datas a confirmar**
+- Técnico de Suporte `2023–2025`, Analista de Suporte `2025–2026`, atual `2026 —`.
+- Período do case Guta IA (`2024 — atual`).
+
+**Imagens a substituir**
+- Foto do Hero: `design-assets/nadson-source.png` (retrato vertical em alta) → `npm run images`.
+- Mockups dos projetos: `public/images/projects/<id>.webp`.
+
+**Conteúdo `[a preencher]`**
+- `role`/`tech` de iGUT Academy e NOSDAN Fit em `featuredProjects`.
+- Estudos de caso de iGUT Academy, Bot Ferinha e NOSDAN Fit (só Guta IA está completo).
+
+**Links / arquivos a confirmar**
+- Currículo: `public/curriculo-nadson-fernandes.pdf` (botão já aponta para lá).
+- Domínio final em `index.html`, `robots.txt` e `sitemap.xml` (hoje `exemplo.com`).
+
+**Não deve ser publicado**
+- Dados de pacientes, credenciais, tokens e endpoints internos (mantidos anonimizados
+  no estudo de caso).
