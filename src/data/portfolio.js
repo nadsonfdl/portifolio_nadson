@@ -4,11 +4,9 @@ export const profile = {
   roleShort: 'Analista de Sistemas e Integrações',
   // Frase de apoio do Hero (profissional, sem clichês).
   heroSupport:
-    'Transformo necessidades operacionais em soluções com APIs, automação, dados e Inteligência Artificial.',
-  headline:
-    'Transformo tecnologia em soluções reais para clínicas, suporte, automações e inteligência artificial.',
-  description:
-    'Atuo com sistemas para área da saúde, suporte técnico avançado, SQL, integrações, automações, Chatwoot/iTALK, APIs e soluções com IA aplicadas ao atendimento e à operação de clínicas.',
+    'Conecto sistemas, dados e processos por meio de APIs, automação e Inteligência Artificial.',
+  heroSecondary:
+    'Atuação prática em ambientes SaaS, integrações, banco de dados e tecnologia para saúde.',
   email: 'nadson.fernandes10@hotmail.com',
   whatsapp: 'https://wa.me/5561996528955',
   whatsappLabel: '+55 61 99652-8955',
@@ -26,49 +24,63 @@ export const navLinks = [
   { label: 'Contato', href: '#contact' },
 ]
 
-export const aboutHighlights = [
-  'Experiência com iGUT Clínicas e Grupo Cevicom.',
-  'Atuação em suporte técnico, banco de dados, integrações e melhorias de produto.',
-  'Vivência com agenda, financeiro, repasses, TISS/XML, NFSe, WhatsApp, Chatwoot e automações.',
-  'Perfil híbrido entre suporte, desenvolvimento, produto e IA.',
+export const aboutContent = {
+  eyebrow: 'Sobre',
+  title: 'Tecnologia aplicada à operação real',
+  lead: 'Atuação entre sistemas, integrações, dados, atendimento técnico avançado e automação. Experiência em transformar problemas operacionais recorrentes em soluções técnicas rastreáveis, documentadas e integradas ao produto.',
+}
+
+// Apenas métricas reais e comprováveis. A 4ª métrica ("sistemas integrados")
+// foi omitida até haver um número confirmado — ver lista de validação no README.
+export const metrics = [
+  { value: '3+', label: 'Anos de experiência' },
+  { value: '200+', label: 'Avaliações de clientes' },
+  { value: '4,66/5', label: 'Satisfação média' },
 ]
 
-export const focusAreas = [
+// "Como transformo problemas em soluções" — processo de trabalho.
+export const processSteps = [
+  { n: '01', title: 'Entendimento do problema', text: 'Leitura do contexto operacional e do impacto real para o time e o cliente.' },
+  { n: '02', title: 'Coleta de evidências', text: 'Reprodução, prints, logs e payloads para sustentar o diagnóstico.' },
+  { n: '03', title: 'Análise de dados e integrações', text: 'Consulta em SQL, leitura de regras e rastreio do fluxo entre sistemas.' },
+  { n: '04', title: 'Definição da causa', text: 'Identificação da causa raiz antes de qualquer correção.' },
+  { n: '05', title: 'Implementação ou encaminhamento', text: 'Correção técnica direta ou encaminhamento estruturado para o time responsável.' },
+  { n: '06', title: 'Validação', text: 'Testes e conferência do comportamento esperado em ambiente real.' },
+  { n: '07', title: 'Documentação e acompanhamento', text: 'Registro do que foi feito e monitoramento do resultado.' },
+]
+
+// Mapa de atuação — domínios reais e as tecnologias usadas em cada um.
+// (Também cumpre o papel de "stack por contexto de uso".)
+export const actuationMap = [
   {
-    title: 'Saúde e operação clínica',
-    text: 'Entendimento prático de rotinas de clínicas, convênios, atendimento, financeiro e suporte.',
+    n: '01',
+    title: 'Sistemas e integrações',
+    text: 'Conexão entre sistemas via APIs, eventos e middlewares.',
+    tech: ['APIs REST', 'Webhooks', 'Autenticação', 'JSON', 'Middlewares'],
   },
   {
-    title: 'Dados e integrações',
-    text: 'SQL, APIs, webhooks, JSON, Postman e análise de inconsistências em ambientes reais.',
+    n: '02',
+    title: 'Dados e diagnóstico',
+    text: 'Investigação de inconsistências e leitura de regras em banco de dados.',
+    tech: ['SQL', 'MariaDB', 'MySQL', 'Logs', 'Payloads'],
   },
   {
-    title: 'IA e automação',
-    text: 'Aplicação de IA, n8n, Typebot e fluxos conversacionais para reduzir atrito operacional.',
+    n: '03',
+    title: 'Automação e IA',
+    text: 'Fluxos conversacionais e agentes aplicados ao atendimento e à operação.',
+    tech: ['Chatwoot', 'Typebot', 'n8n', 'OpenWebUI', 'Agentes'],
   },
   {
-    title: 'Atendimento técnico',
-    text: 'Suporte avançado com comunicação clara, diagnóstico rápido e foco em continuidade da operação.',
+    n: '04',
+    title: 'Operação e saúde',
+    text: 'Rotinas de clínicas: agenda, faturamento e convênios.',
+    tech: ['Agenda', 'Faturamento', 'TISS', 'NFSe', 'Repasses'],
   },
 ]
 
-export const supportMetrics = [
-  { value: '4.66/5.0', label: 'Média de satisfação em atendimentos' },
-  { value: '+200', label: 'Avaliações reais de clientes' },
-  { value: 'Suporte N2+', label: 'Atuação em demandas técnicas avançadas' },
-  { value: 'SQL + iGUT', label: 'Diagnóstico em rotina clínica e dados' },
-]
-
-export const skillGroups = [
-  { category: 'Back-end', items: ['PHP', 'Node.js'] },
-  { category: 'Front-end', items: ['React', 'JavaScript', 'HTML', 'CSS'] },
-  { category: 'Banco de Dados', items: ['MySQL', 'MariaDB', 'SQL'] },
-  { category: 'Integrações', items: ['REST API', 'Webhooks', 'JSON', 'Postman'] },
-  { category: 'Saúde/TISS', items: ['TISS', 'XML', 'Operadoras', 'Guias', 'Repasses'] },
-  { category: 'IA e Automação', items: ['OpenAI', 'Gemini', 'n8n', 'Typebot'] },
-  { category: 'Atendimento e Chat', items: ['Chatwoot', 'iTALK', 'WhatsApp API'] },
-  { category: 'DevOps/Ferramentas', items: ['Git', 'GitHub', 'Docker', 'Linux'] },
-]
+// Linguagens/frameworks e ferramentas de apoio (contexto de desenvolvimento).
+export const devStack = ['PHP', 'JavaScript', 'Python', 'React', 'Node.js']
+export const tools = ['Git', 'GitHub', 'VS Code', 'Navicat', 'phpMyAdmin', 'Postman']
 
 export const projects = [
   {

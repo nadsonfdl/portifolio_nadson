@@ -20,6 +20,21 @@
     --accent-deep: #8a6a20;  /* dourado escuro p/ gradientes */
     --ink: #0a0a0a;          /* texto sobre o dourado */
 
+    /* ---- Superfícies para alternância editorial (não deixar tudo preto) ---- */
+    --surface-base: #0a0a0a;   /* preto profundo */
+    --surface-graphite: #101011; /* grafite */
+    --surface-warm: #13110d;   /* grafite quente (leve calor) */
+
+    /* ---- Raios, sombras, movimento ---- */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --shadow-soft: 0 20px 60px rgba(0, 0, 0, 0.45);
+    --dur-fast: 0.2s;
+    --dur-med: 0.45s;
+    --dur-slow: 0.7s;
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
     /* ---- Aliases retrocompatíveis (componentes antigos) ---- */
     --color-bg: var(--bg);
     --color-bg-card: var(--surface);
@@ -136,6 +151,51 @@
 }
 .hero-marquee-track:hover {
   animation-play-state: paused;
+}
+
+/* ---- Utilitários editoriais ---- */
+/* Largura de leitura confortável (~60–75 caracteres) */
+.measure { max-width: 62ch; }
+.measure-tight { max-width: 46ch; }
+
+/* Rótulo pequeno técnico (eyebrow) */
+.eyebrow {
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* Numeração editorial (metadados) */
+.numeral {
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+  font-feature-settings: 'tnum' 1;
+}
+
+/* Sublinhado animado para links/itens de navegação */
+.link-underline {
+  position: relative;
+}
+.link-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 1px;
+  width: 0;
+  background: var(--accent);
+  transition: width var(--dur-med) var(--ease-out);
+}
+.link-underline:hover::after,
+.link-underline:focus-visible::after {
+  width: 100%;
+}
+
+/* Textura sutil (grão) para seções de contraste */
+.grain-soft {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+  background-size: 3px 3px;
 }
 
 /* ---- Respeito a prefers-reduced-motion ---- */

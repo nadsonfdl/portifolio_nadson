@@ -2,8 +2,8 @@ import { useState, useCallback } from 'react'
 import Loader from './components/Loader'
 import Header from './components/Header'
 import Hero from './components/hero/Hero'
-import IntroSection from './components/IntroSection'
-import NeuralSection from './components/NeuralSection'
+import About from './components/about/About'
+import ActuationMap from './components/about/ActuationMap'
 import ExperienceSection from './components/ExperienceSection'
 import TestimonialsSection from './components/TestimonialsSection'
 import ProjectsSection from './components/ProjectsSection'
@@ -29,8 +29,8 @@ export default function App() {
         <Header />
         <main>
           <Hero />
-          <IntroSection />
-          <NeuralSection />
+          <About />
+          <ActuationMap />
           <ExperienceSection />
           <TestimonialsSection />
           <ProjectsSection />

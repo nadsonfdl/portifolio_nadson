@@ -68,6 +68,16 @@ export default function Hero() {
               {profile.heroSupport}
             </motion.p>
 
+            <motion.p
+              variants={fadeUp}
+              initial="hidden"
+              animate="show"
+              custom={1.12}
+              className="measure mt-4 text-sm leading-relaxed text-[var(--muted)] md:text-base"
+            >
+              {profile.heroSecondary}
+            </motion.p>
+
             <motion.div variants={fadeUp} initial="hidden" animate="show" custom={1.18}>
               <HeroActions className="mt-7" />
             </motion.div>
