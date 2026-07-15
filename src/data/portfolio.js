@@ -82,106 +82,157 @@ export const actuationMap = [
 export const devStack = ['PHP', 'JavaScript', 'Python', 'React', 'Node.js']
 export const tools = ['Git', 'GitHub', 'VS Code', 'Navicat', 'phpMyAdmin', 'Postman']
 
-export const projects = [
+// Trajetória profissional. NOTA: datas dos cargos anteriores precisam de
+// confirmação do Nadson (ver lista de validação no README).
+export const experienceTimeline = [
   {
-    id: 'igut-academy',
-    category: 'Educação de clientes',
-    title: 'iGUT Academy',
-    description: 'Plataforma de educação e treinamento para clientes.',
-    details:
-      'Organização de conteúdos e trilhas para melhorar autonomia, onboarding e entendimento das rotinas do sistema.',
-    tags: ['Treinamento', 'Produto', 'Clientes', 'iGUT'],
-    accent: '#D9A441',
+    period: '2026 — atual',
+    role: 'Analista de Suporte Técnico',
+    scope: 'Sistemas, Integrações e IA',
+    org: 'iGUT Clínicas / Grupo Cevicom',
+    current: true,
+    bullets: [
+      'Investiguei incidentes por logs, payloads e SQL.',
+      'Integrei sistemas via APIs REST e webhooks.',
+      'Desenvolvi automações e middlewares.',
+      'Implementei agentes de IA e fluxos conversacionais.',
+      'Diagnostiquei e corrigi inconsistências em banco de dados.',
+      'Levantei requisitos e documentei soluções.',
+      'Apoiei produto, desenvolvimento e operação com visão técnica.',
+    ],
   },
   {
+    period: '2025 — 2026',
+    role: 'Analista de Suporte',
+    scope: 'Suporte avançado e dados',
+    org: 'iGUT Clínicas / Grupo Cevicom',
+    bullets: [
+      'Suporte técnico avançado e análise de inconsistências em dados.',
+      'Apoio a integrações e a melhorias de produto.',
+    ],
+  },
+  {
+    period: '2023 — 2025',
+    role: 'Técnico de Suporte',
+    scope: 'Atendimento técnico',
+    org: 'iGUT Clínicas / Grupo Cevicom',
+    bullets: [
+      'Atendimento técnico e resolução de incidentes.',
+      'Suporte à rotina operacional das clínicas.',
+    ],
+  },
+]
+
+export const featuredProjects = [
+  {
     id: 'guta-ia',
-    category: 'IA aplicada ao suporte',
+    category: 'IA & Suporte',
     title: 'Guta IA',
-    description: 'Assistente inteligente para apoio ao suporte, triagem e atendimento.',
-    details:
-      'Uso de IA para apoiar diagnóstico, classificação de solicitações e respostas com contexto operacional.',
-    tags: ['IA', 'Suporte', 'Triagem', 'Atendimento'],
-    accent: '#E8C574',
+    summary: 'Assistente de IA para triagem, respostas e encaminhamentos no suporte.',
+    tech: ['Chatwoot', 'Webhooks', 'PHP', 'OpenWebUI', 'n8n', 'MySQL'],
+    role: 'Arquitetura, desenvolvimento e implantação',
+    caseStudy: 'guta-ia',
+  },
+  {
+    id: 'igut-academy',
+    category: 'Educação',
+    title: 'iGUT Academy',
+    summary: 'Plataforma de educação corporativa para clientes e times internos.',
+    tech: ['Produto', 'Conteúdo', 'Onboarding'], // [a preencher] com stack real
+    role: '[a preencher]',
+    caseStudy: null,
   },
   {
     id: 'bot-ferinha',
-    category: 'Automação de agenda',
+    category: 'Automação',
     title: 'Bot Ferinha',
-    description: 'Fluxo de agendamento via WhatsApp, Typebot, Chatwoot e API iGUT.',
-    details:
-      'Integração entre canais de atendimento e sistema para reduzir etapas manuais em fluxos de agenda.',
-    tags: ['WhatsApp', 'Typebot', 'Chatwoot', 'API iGUT'],
-    accent: '#C7923A',
+    summary: 'Fluxo completo de agendamento via WhatsApp, Typebot e API iGUT.',
+    tech: ['WhatsApp API', 'Typebot', 'Chatwoot', 'API iGUT'],
+    role: 'Integração e automação do fluxo',
+    caseStudy: null,
   },
   {
     id: 'nosdan-fit',
-    category: 'Produto mobile',
+    category: 'Produto',
     title: 'NOSDAN Fit',
-    description: 'Aplicativo fitness com foco em treino, evolução, comunidade e experiência mobile.',
-    details:
-      'Experiência voltada a acompanhamento de treino, progresso do usuário e engajamento em comunidade.',
-    tags: ['Mobile', 'Fitness', 'UX', 'Comunidade'],
-    accent: '#E0B45A',
+    summary: 'Aplicativo de treinos e acompanhamento com foco em performance.',
+    tech: ['Mobile', 'UX'], // [a preencher] com stack real
+    role: '[a preencher]',
+    caseStudy: null,
   },
+]
+
+export const secondaryProjects = [
   {
     id: 'italk-chatwoot',
-    category: 'Integrações de atendimento',
-    title: 'Integrações iTALK/Chatwoot',
-    description: 'Integrações com WhatsApp, webhooks, APIs e automações de atendimento.',
-    details:
-      'Conexão entre ferramentas de conversa, webhooks e sistemas internos para dar fluidez ao suporte.',
-    tags: ['iTALK', 'Chatwoot', 'Webhooks', 'WhatsApp API'],
-    accent: '#B8863A',
+    title: 'Integrações iTALK / Chatwoot',
+    summary: 'Conexão entre canais de conversa, webhooks e sistemas internos.',
   },
   {
-    id: 'tiss-xml-operadoras',
-    category: 'Saúde suplementar',
-    title: 'TISS/XML e Operadoras',
-    description:
-      'Apoio técnico em guias, lotes, XML, glosas, repasses e regras de convênios.',
-    details:
-      'Atuação próxima às rotinas de faturamento e convênios para investigar inconsistências e apoiar correções.',
-    tags: ['TISS', 'XML', 'Guias', 'Repasses'],
-    accent: '#E0B45A',
+    id: 'tiss-xml',
+    title: 'TISS / XML e operadoras',
+    summary: 'Apoio técnico a guias, lotes, glosas e repasses de convênios.',
   },
 ]
 
-export const experience = {
-  role: 'Analista de Sistemas / Suporte Técnico',
-  company: 'iGUT Clínicas / Grupo Cevicom',
-  activities: [
-    'Suporte técnico avançado a clínicas.',
-    'Análise e correção de inconsistências em banco de dados.',
-    'Apoio em integrações com WhatsApp, Chatwoot, APIs e automações.',
-    'Apoio em TISS/XML, financeiro, repasses e rotinas operacionais.',
-    'Participação em melhorias de produto e processos internos.',
-  ],
+// Estudo de caso. Resultados são qualitativos (sem métricas inventadas) e
+// dependem de confirmação do Nadson. Dados sensíveis não são expostos.
+export const caseStudies = {
+  'guta-ia': {
+    title: 'Guta IA — triagem inteligente',
+    category: 'IA aplicada ao suporte',
+    summary: 'Automação de suporte com IA, integrada ao Chatwoot, base de conhecimento e APIs.',
+    client: 'Grupo Cevicom (iGUT Clínicas)',
+    period: '2024 — atual', // [confirmar]
+    role: 'Arquitetura, desenvolvimento e implantação',
+    tech: ['PHP', 'Webhooks', 'APIs', 'OpenWebUI', 'Chatwoot', 'n8n', 'MySQL'],
+    flow: [
+      { label: 'Usuário', sub: 'WhatsApp' },
+      { label: 'Chatwoot', sub: 'Atendimento' },
+      { label: 'Webhook', sub: 'Evento' },
+      { label: 'Middleware', sub: 'PHP' },
+      { label: 'Agente de IA', sub: 'OpenWebUI' },
+      { label: 'Base de conhecimento', sub: 'Documentos e regras' },
+      { label: 'API do sistema', sub: 'Consulta e ação' },
+      { label: 'Resposta', sub: 'Etiquetas e logs' },
+    ],
+    // Resultados qualitativos — [validar com o Nadson]
+    results: [
+      'Redução do tempo médio de resposta',
+      'Triagens mais precisas',
+      'Encaminhamentos automáticos',
+      'Base de conhecimento centralizada e reutilizável',
+      'Mais autonomia para o time',
+      'Escalabilidade do atendimento',
+    ],
+    confidentiality:
+      'Dados de pacientes, credenciais, tokens e endpoints internos foram omitidos ou anonimizados.',
+  },
 }
 
-export const testimonials = [
-  'Nadson sempre ágil e certeiro! Corte rápido tramontina!',
-  'Nadson o ferinha!! O melhor.',
-  'O Nadson foi resolutivo no que estava pendente há alguns dias. Falei com ele e logo resolveu.',
-  'Sempre que preciso já vou atrás do Nadson. Ele só finaliza quando de fato resolveu a demanda.',
-  'Top esse menino do DF!',
-  'Quase me esqueço de elogiar esse maravilhoso. Nadson como sempre luz, ótimo atendimento, perfeito!',
-  'Nadson é fera! Me ajudou muito com o report.',
-  'Fizemos treinamento com Nadson e foi excelente. Tem domínio do assunto e excelente didática.',
-  'Agradecer ao colaborador pela prestatividade. Obrigado, Nadson Ferinha.',
-  'Nadson é um amor de pessoa! Me auxilia com bastante eficiência, muito atencioso e paciente.',
-  'Nadson excelente profissional, muito competente!',
-  'Nadson arrasou no atendimento.',
-  'Nadson com um atendimento de excelência! Dedicação e eficiência total.',
-  'Obrigada Nadson por sempre me ajudar.',
-  'Nadson sempre resolvendo tudo.',
-  'Atendimento cordial e solução rápida.',
-  'Nadson é maravilhoso, sempre simpático e tira todas as minhas dúvidas.',
-  'Nadson excelente! Atendimento rápido e eficiente.',
-  'Atendente muito extrovertido e simpático. Deu certo... obrigada!',
-  'Quero agradecer o Nadson pelo excelente trabalho, parabéns por sua dedicação e esforços.',
-  'Atendimento do Nadson é excelente! Cordial e solução rápida.',
-  'Quero parabenizar o colaborador Nadson. Todas as vezes que preciso de suporte ele resolve.',
-  'Nadson, muito ágil no atendimento... nota 10!',
-  'Excelentes profissionais, rápidos e resolutivos. Parabéns à equipe!',
-  'Pronto atendimento e muita prestatividade. Valeu, Ferinha!',
+// Seleção curada (anonimizada). Reduzida do conjunto original de avaliações reais.
+export const selectedTestimonials = [
+  {
+    quote:
+      'Foi resolutivo no que estava pendente havia alguns dias. Falei com ele e logo resolveu.',
+    author: 'Cliente atendido',
+    context: 'Suporte técnico',
+    featured: true,
+  },
+  {
+    quote: 'Ele só finaliza quando de fato resolveu a demanda.',
+    author: 'Cliente atendido',
+    context: 'Autonomia',
+  },
+  {
+    quote: 'Fizemos treinamento e foi excelente. Domínio do assunto e ótima didática.',
+    author: 'Cliente atendido',
+    context: 'Conhecimento técnico',
+  },
 ]
+
+export const contactContent = {
+  eyebrow: 'Contato',
+  title: 'Aberto a oportunidades em Sistemas, Integrações e Automação',
+  lead: 'Disponível para conversar sobre oportunidades, projetos e desafios técnicos envolvendo sistemas, APIs, automação, dados e Inteligência Artificial.',
+}

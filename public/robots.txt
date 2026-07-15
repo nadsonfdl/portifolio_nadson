@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: trocar pelo domínio final do deploy
+Sitemap: https://nadson-fernandes.exemplo.com/sitemap.xml

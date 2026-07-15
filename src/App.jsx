@@ -5,8 +5,9 @@ import Hero from './components/hero/Hero'
 import About from './components/about/About'
 import ActuationMap from './components/about/ActuationMap'
 import ExperienceSection from './components/ExperienceSection'
-import TestimonialsSection from './components/TestimonialsSection'
 import ProjectsSection from './components/ProjectsSection'
+import CaseStudy from './components/CaseStudy'
+import TestimonialsSection from './components/TestimonialsSection'
 import Footer from './components/Footer'
 
 export default function App() {
@@ -32,8 +33,9 @@ export default function App() {
           <About />
           <ActuationMap />
           <ExperienceSection />
-          <TestimonialsSection />
           <ProjectsSection />
+          <CaseStudy />
+          <TestimonialsSection />
         </main>
         <Footer />
       </div>
