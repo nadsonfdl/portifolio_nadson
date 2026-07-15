@@ -12,9 +12,9 @@ function FocusCard({ area, index }) {
       initial={{ opacity: 0, y: 24 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ delay: index * 0.08, duration: 0.55 }}
-      className="border border-white/10 bg-white/[0.025] p-5 rounded-lg hover:border-[#00e5ff]/40 hover:bg-[#00e5ff]/[0.04] transition-colors duration-300"
+      className="border border-white/10 bg-white/[0.025] p-5 rounded-lg hover:border-[#D9A441]/40 hover:bg-[#D9A441]/[0.04] transition-colors duration-300"
     >
-      <span className="text-xs font-mono-custom text-[#00e5ff]">0{index + 1}</span>
+      <span className="text-xs font-mono-custom text-[#D9A441]">0{index + 1}</span>
       <h3 className="mt-4 text-lg font-bold tracking-normal text-white">{area.title}</h3>
       <p className="mt-3 text-sm leading-relaxed text-white/60">{area.text}</p>
     </motion.article>
@@ -31,9 +31,9 @@ function SkillGroup({ group, index }) {
       initial={{ opacity: 0, y: 24 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ delay: index * 0.04, duration: 0.5 }}
-      className="rounded-lg border border-white/10 bg-[#0a0f13] p-5 hover:border-[#00e5ff]/35 transition-colors duration-300"
+      className="rounded-lg border border-white/10 bg-[#0a0f13] p-5 hover:border-[#D9A441]/35 transition-colors duration-300"
     >
-      <h3 className="text-xs font-mono-custom tracking-widest uppercase text-[#00e5ff]">
+      <h3 className="text-xs font-mono-custom tracking-widest uppercase text-[#D9A441]">
         {group.category}
       </h3>
       <div className="mt-4 flex flex-wrap gap-2">
@@ -60,9 +60,9 @@ function SupportMetric({ metric, index }) {
       initial={{ opacity: 0, y: 24 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ delay: index * 0.06, duration: 0.5 }}
-      className="relative overflow-hidden rounded-lg border border-[#00e5ff]/20 bg-[#00e5ff]/[0.045] p-5"
+      className="relative overflow-hidden rounded-lg border border-[#D9A441]/20 bg-[#D9A441]/[0.045] p-5"
     >
-      <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#00e5ff] to-transparent opacity-70" />
+      <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#D9A441] to-transparent opacity-70" />
       <p className="text-3xl md:text-4xl font-black text-white tracking-normal">{metric.value}</p>
       <p className="mt-3 text-xs md:text-sm leading-relaxed text-white/55">{metric.label}</p>
     </motion.article>
@@ -82,7 +82,7 @@ export default function IntroSection() {
               initial={{ opacity: 0, x: -16 }}
               animate={inView ? { opacity: 1, x: 0 } : {}}
               transition={{ duration: 0.5 }}
-              className="text-xs font-mono-custom tracking-widest uppercase text-[#00e5ff]"
+              className="text-xs font-mono-custom tracking-widest uppercase text-[#D9A441]"
             >
               Sobre
             </motion.span>
@@ -112,7 +112,7 @@ export default function IntroSection() {
             <ul className="mt-7 grid grid-cols-1 gap-3">
               {aboutHighlights.map(item => (
                 <li key={item} className="flex gap-3 text-sm md:text-base text-white/70">
-                  <span className="mt-2 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#00e5ff]" />
+                  <span className="mt-2 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#D9A441]" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -135,7 +135,7 @@ export default function IntroSection() {
         <div className="mt-20">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 border-b border-white/10 pb-6 mb-8">
             <div>
-              <span className="text-xs font-mono-custom tracking-widest uppercase text-[#00e5ff]">
+              <span className="text-xs font-mono-custom tracking-widest uppercase text-[#D9A441]">
                 Habilidades
               </span>
               <h2 className="mt-3 text-3xl md:text-5xl font-black uppercase leading-none tracking-normal text-white">

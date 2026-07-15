@@ -1,6 +1,10 @@
 export const profile = {
   name: 'Nadson Fernandes',
-  position: 'Analista de Sistemas | IA | Integrações | HealthTech',
+  position: 'Analista de Sistemas e Integrações',
+  roleShort: 'Analista de Sistemas e Integrações',
+  // Frase de apoio do Hero (profissional, sem clichês).
+  heroSupport:
+    'Transformo necessidades operacionais em soluções com APIs, automação, dados e Inteligência Artificial.',
   headline:
     'Transformo tecnologia em soluções reais para clínicas, suporte, automações e inteligência artificial.',
   description:
@@ -10,15 +14,15 @@ export const profile = {
   whatsappLabel: '+55 61 99652-8955',
   github: 'https://github.com/nadsonfdl',
   linkedin: 'https://www.linkedin.com/in/nadson-fernandes-02815522b',
-  location: 'Brasil',
+  location: 'Brasília, Brasil',
+  // Coloque o PDF em: public/curriculo-nadson-fernandes.pdf
+  resume: '/curriculo-nadson-fernandes.pdf',
 }
 
 export const navLinks = [
-  { label: 'Início', href: '#home' },
+  { label: 'Projetos', href: '#projects' },
   { label: 'Sobre', href: '#about' },
   { label: 'Experiência', href: '#experience' },
-  { label: 'Avaliações', href: '#testimonials' },
-  { label: 'Projetos', href: '#projects' },
   { label: 'Contato', href: '#contact' },
 ]
 
@@ -75,7 +79,7 @@ export const projects = [
     details:
       'Organização de conteúdos e trilhas para melhorar autonomia, onboarding e entendimento das rotinas do sistema.',
     tags: ['Treinamento', 'Produto', 'Clientes', 'iGUT'],
-    accent: '#00e5ff',
+    accent: '#D9A441',
   },
   {
     id: 'guta-ia',
@@ -85,7 +89,7 @@ export const projects = [
     details:
       'Uso de IA para apoiar diagnóstico, classificação de solicitações e respostas com contexto operacional.',
     tags: ['IA', 'Suporte', 'Triagem', 'Atendimento'],
-    accent: '#6ee7ff',
+    accent: '#E8C574',
   },
   {
     id: 'bot-ferinha',
@@ -95,7 +99,7 @@ export const projects = [
     details:
       'Integração entre canais de atendimento e sistema para reduzir etapas manuais em fluxos de agenda.',
     tags: ['WhatsApp', 'Typebot', 'Chatwoot', 'API iGUT'],
-    accent: '#22d3ee',
+    accent: '#C7923A',
   },
   {
     id: 'nosdan-fit',
@@ -105,7 +109,7 @@ export const projects = [
     details:
       'Experiência voltada a acompanhamento de treino, progresso do usuário e engajamento em comunidade.',
     tags: ['Mobile', 'Fitness', 'UX', 'Comunidade'],
-    accent: '#38bdf8',
+    accent: '#E0B45A',
   },
   {
     id: 'italk-chatwoot',
@@ -115,7 +119,7 @@ export const projects = [
     details:
       'Conexão entre ferramentas de conversa, webhooks e sistemas internos para dar fluidez ao suporte.',
     tags: ['iTALK', 'Chatwoot', 'Webhooks', 'WhatsApp API'],
-    accent: '#60a5fa',
+    accent: '#B8863A',
   },
   {
     id: 'tiss-xml-operadoras',
@@ -126,7 +130,7 @@ export const projects = [
     details:
       'Atuação próxima às rotinas de faturamento e convênios para investigar inconsistências e apoiar correções.',
     tags: ['TISS', 'XML', 'Guias', 'Repasses'],
-    accent: '#7dd3fc',
+    accent: '#E0B45A',
   },
 ]
 

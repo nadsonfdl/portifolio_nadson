@@ -1,7 +1,7 @@
 import { useState, useCallback } from 'react'
 import Loader from './components/Loader'
 import Header from './components/Header'
-import HeroSection from './components/HeroSection'
+import Hero from './components/hero/Hero'
 import IntroSection from './components/IntroSection'
 import NeuralSection from './components/NeuralSection'
 import ExperienceSection from './components/ExperienceSection'
@@ -28,7 +28,7 @@ export default function App() {
       >
         <Header />
         <main>
-          <HeroSection />
+          <Hero />
           <IntroSection />
           <NeuralSection />
           <ExperienceSection />

@@ -18,7 +18,7 @@ function MarqueeRow({ items, direction = 'left', duration = '70s' }) {
           >
             <p className="text-sm md:text-[15px] leading-relaxed text-white/68">"{content}"</p>
             <div className="mt-6 flex items-center gap-3 border-t border-white/10 pt-4">
-              <div className="h-9 w-9 rounded-full border border-[#00e5ff]/30 bg-[#00e5ff]/10 flex items-center justify-center text-sm font-black text-[#00e5ff]">
+              <div className="h-9 w-9 rounded-full border border-[#D9A441]/30 bg-[#D9A441]/10 flex items-center justify-center text-sm font-black text-[#D9A441]">
                 ★
               </div>
               <div>
@@ -73,9 +73,9 @@ export default function TestimonialsSection() {
           initial={{ opacity: 0, y: 22 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="inline-flex items-center gap-3 rounded-full border border-[#00e5ff]/25 bg-[#00e5ff]/[0.055] px-4 py-2 mb-7"
+          className="inline-flex items-center gap-3 rounded-full border border-[#D9A441]/25 bg-[#D9A441]/[0.055] px-4 py-2 mb-7"
         >
-          <span className="h-2 w-2 rounded-full bg-[#00e5ff] animate-pulse" />
+          <span className="h-2 w-2 rounded-full bg-[#D9A441] animate-pulse" />
           <span className="text-xs font-mono-custom uppercase tracking-widest text-white/72">
             Média de satisfação: 4.66 / 5.0
           </span>
@@ -89,7 +89,7 @@ export default function TestimonialsSection() {
         >
           <h2 className="text-4xl md:text-6xl font-black uppercase leading-none tracking-normal text-white">
             O suporte
-            <span className="block text-[#00e5ff]">que o cliente lembra</span>
+            <span className="block text-[#D9A441]">que o cliente lembra</span>
           </h2>
           <p className="text-base md:text-lg leading-relaxed text-white/62 max-w-2xl">
             Antes de qualquer automação, existe atendimento bem feito: escuta, diagnóstico,

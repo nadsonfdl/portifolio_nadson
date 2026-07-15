@@ -31,7 +31,7 @@ export default function Footer() {
               initial={{ opacity: 0, x: -16 }}
               animate={inView ? { opacity: 1, x: 0 } : {}}
               transition={{ duration: 0.5 }}
-              className="text-xs font-mono-custom tracking-widest uppercase text-[#00e5ff]"
+              className="text-xs font-mono-custom tracking-widest uppercase text-[#D9A441]"
             >
               Contato
             </motion.span>
@@ -60,7 +60,7 @@ export default function Footer() {
               href={profile.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#00e5ff] px-6 py-3 text-sm font-black uppercase tracking-widest text-black hover:bg-white transition-colors"
+              className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#D9A441] px-6 py-3 text-sm font-black uppercase tracking-widest text-black hover:bg-white transition-colors"
             >
               <MessageCircle size={18} />
               Chamar no WhatsApp
@@ -79,9 +79,9 @@ export default function Footer() {
                 href={href}
                 target={href.startsWith('mailto:') ? undefined : '_blank'}
                 rel={href.startsWith('mailto:') ? undefined : 'noopener noreferrer'}
-                className="rounded-lg border border-white/10 bg-white/[0.025] p-5 hover:border-[#00e5ff]/40 hover:bg-[#00e5ff]/[0.035] transition-colors"
+                className="rounded-lg border border-white/10 bg-white/[0.025] p-5 hover:border-[#D9A441]/40 hover:bg-[#D9A441]/[0.035] transition-colors"
               >
-                <div className="w-10 h-10 rounded-lg border border-[#00e5ff]/25 bg-[#00e5ff]/10 flex items-center justify-center text-[#00e5ff]">
+                <div className="w-10 h-10 rounded-lg border border-[#D9A441]/25 bg-[#D9A441]/10 flex items-center justify-center text-[#D9A441]">
                   {createElement(icon, { size: 20 })}
                 </div>
                 <p className="mt-5 text-xs font-mono-custom tracking-widest uppercase text-white/40">
@@ -92,7 +92,7 @@ export default function Footer() {
             ))}
 
             <div className="rounded-lg border border-white/10 bg-white/[0.025] p-5 sm:col-span-2">
-              <div className="w-10 h-10 rounded-lg border border-[#00e5ff]/25 bg-[#00e5ff]/10 flex items-center justify-center text-[#00e5ff]">
+              <div className="w-10 h-10 rounded-lg border border-[#D9A441]/25 bg-[#D9A441]/10 flex items-center justify-center text-[#D9A441]">
                 <MapPin size={20} />
               </div>
               <p className="mt-5 text-xs font-mono-custom tracking-widest uppercase text-white/40">

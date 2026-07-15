@@ -43,12 +43,12 @@ export default function NeuralSection() {
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6 }}
           >
-            <span className="text-xs font-mono-custom tracking-widest uppercase text-[#00e5ff]">
+            <span className="text-xs font-mono-custom tracking-widest uppercase text-[#D9A441]">
               Modo de atuação
             </span>
             <h2 className="mt-4 text-3xl md:text-5xl font-black uppercase leading-none tracking-normal text-white">
               Do chamado
-              <span className="block text-[#00e5ff]">à solução</span>
+              <span className="block text-[#D9A441]">à solução</span>
             </h2>
             <p className="mt-6 text-base md:text-lg leading-relaxed text-white/60 max-w-xl">
               Um fluxo mais direto: entender o problema, rastrear evidências, consultar dados,
@@ -63,9 +63,9 @@ export default function NeuralSection() {
                 initial={{ opacity: 0, y: 18 }}
                 animate={inView ? { opacity: 1, y: 0 } : {}}
                 transition={{ delay: 0.12 + index * 0.06, duration: 0.5 }}
-                className="rounded-lg border border-white/10 bg-white/[0.025] p-5 hover:border-[#00e5ff]/35 transition-colors"
+                className="rounded-lg border border-white/10 bg-white/[0.025] p-5 hover:border-[#D9A441]/35 transition-colors"
               >
-                <div className="w-10 h-10 rounded-lg border border-[#00e5ff]/20 bg-[#00e5ff]/10 flex items-center justify-center text-[#00e5ff]">
+                <div className="w-10 h-10 rounded-lg border border-[#D9A441]/20 bg-[#D9A441]/10 flex items-center justify-center text-[#D9A441]">
                   {createElement(icon, { size: 20 })}
                 </div>
                 <h3 className="mt-5 text-lg font-bold text-white tracking-normal">{title}</h3>

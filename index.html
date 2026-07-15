@@ -3,11 +3,80 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nadson Fernandes | IA, Integrações e HealthTech</title>
-    <meta name="description" content="Portfólio profissional de Nadson Fernandes, Analista de Sistemas com foco em HealthTech, IA, integrações, SQL, automações, Chatwoot/iTALK, APIs e TISS/XML." />
+    <meta name="theme-color" content="#0a0a0a" />
+
+    <title>Nadson Fernandes | Analista de Sistemas e Integrações</title>
+    <meta
+      name="description"
+      content="Analista de Sistemas e Integrações com experiência em APIs REST, SQL, automação, Inteligência Artificial e plataformas SaaS para saúde."
+    />
+
+    <!-- TODO: trocar pela URL final do deploy (canonical, og:url e og:image precisam de URL absoluta). -->
+    <link rel="canonical" href="https://nadson-fernandes.exemplo.com/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Nadson Fernandes" />
+    <meta property="og:title" content="Nadson Fernandes | Analista de Sistemas e Integrações" />
+    <meta
+      property="og:description"
+      content="Analista de Sistemas e Integrações com experiência em APIs REST, SQL, automação, Inteligência Artificial e plataformas SaaS para saúde."
+    />
+    <meta property="og:url" content="https://nadson-fernandes.exemplo.com/" />
+    <meta property="og:image" content="https://nadson-fernandes.exemplo.com/images/nadson-hero-768.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nadson Fernandes | Analista de Sistemas e Integrações" />
+    <meta
+      name="twitter:description"
+      content="Analista de Sistemas e Integrações com experiência em APIs REST, SQL, automação, IA e SaaS para saúde."
+    />
+    <meta name="twitter:image" content="https://nadson-fernandes.exemplo.com/images/nadson-hero-768.png" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fontes: Space Grotesk (display) + Inter (UI/texto) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Preload do asset crítico do Hero -->
+    <link rel="preload" as="image" href="/images/nadson-hero-768.webp" type="image/webp" fetchpriority="high" />
+
+    <!-- Dados estruturados: Person -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nadson Fernandes",
+        "jobTitle": "Analista de Sistemas e Integrações",
+        "email": "mailto:nadson.fernandes10@hotmail.com",
+        "url": "https://nadson-fernandes.exemplo.com/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Brasília",
+          "addressCountry": "BR"
+        },
+        "sameAs": [
+          "https://github.com/nadsonfdl",
+          "https://www.linkedin.com/in/nadson-fernandes-02815522b"
+        ],
+        "knowsAbout": [
+          "APIs REST",
+          "Webhooks",
+          "SQL",
+          "Automação",
+          "Inteligência Artificial",
+          "Integração de sistemas",
+          "SaaS para saúde"
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

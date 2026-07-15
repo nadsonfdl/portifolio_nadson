@@ -50,7 +50,7 @@ function ProjectModal({ project, onClose }) {
         <button
           onClick={onClose}
           aria-label="Fechar detalhes"
-          className="absolute right-4 top-4 z-20 rounded-full border border-white/10 bg-black/50 p-2 text-white/60 hover:text-white hover:border-[#00e5ff]/50 transition-colors"
+          className="absolute right-4 top-4 z-20 rounded-full border border-white/10 bg-black/50 p-2 text-white/60 hover:text-white hover:border-[#D9A441]/50 transition-colors"
         >
           <X size={20} />
         </button>
@@ -122,7 +122,7 @@ function ProjectCard({ project, index, onClick }) {
       initial={{ opacity: 0, y: 28 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ delay: index * 0.07, duration: 0.58, ease: [0.76, 0, 0.24, 1] }}
-      className="group relative flex min-h-[360px] flex-col rounded-lg border border-white/10 bg-white/[0.025] p-5 md:p-6 overflow-hidden hover:border-[#00e5ff]/45 hover:bg-[#00e5ff]/[0.035] transition-colors duration-300"
+      className="group relative flex min-h-[360px] flex-col rounded-lg border border-white/10 bg-white/[0.025] p-5 md:p-6 overflow-hidden hover:border-[#D9A441]/45 hover:bg-[#D9A441]/[0.035] transition-colors duration-300"
       data-project-id={project.id}
     >
       <div
@@ -167,10 +167,10 @@ function ProjectCard({ project, index, onClick }) {
       <button
         onClick={onClick}
         aria-label={`Ver detalhes de ${project.title}`}
-        className="relative z-10 mt-auto pt-8 inline-flex items-center justify-between gap-3 text-left text-sm font-black uppercase tracking-widest text-white group-hover:text-[#00e5ff] transition-colors"
+        className="relative z-10 mt-auto pt-8 inline-flex items-center justify-between gap-3 text-left text-sm font-black uppercase tracking-widest text-white group-hover:text-[#D9A441] transition-colors"
       >
         Ver detalhes
-        <span className="rounded-full border border-white/10 p-2 group-hover:border-[#00e5ff]/45 transition-colors">
+        <span className="rounded-full border border-white/10 p-2 group-hover:border-[#D9A441]/45 transition-colors">
           <ArrowUpRight size={16} strokeWidth={2.5} />
         </span>
       </button>
@@ -191,7 +191,7 @@ export default function ProjectsSection() {
             initial={{ opacity: 0, x: -16 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.5 }}
-            className="text-xs font-mono-custom tracking-widest uppercase text-[#00e5ff]"
+            className="text-xs font-mono-custom tracking-widest uppercase text-[#D9A441]"
           >
             Projetos
           </motion.span>
@@ -204,7 +204,7 @@ export default function ProjectsSection() {
               className="text-4xl md:text-6xl font-black uppercase tracking-normal leading-none text-white"
             >
               Portfólio
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#00e5ff] to-[#7c3aed]">
+              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#D9A441] to-[#8A6A20]">
                 aplicado
               </span>
             </motion.h2>
