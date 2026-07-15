@@ -4,7 +4,7 @@ import { ArrowDown } from 'lucide-react'
 import { profile } from '../../data/portfolio'
 import HeroPortrait from './HeroPortrait'
 import HeroParticles from './HeroParticles'
-import HeroMarquee from './HeroMarquee'
+import HeroBottomRibbon from './HeroBottomRibbon'
 import HeroActions from './HeroActions'
 import LocationBadge from './LocationBadge'
 import RoleBadge from './RoleBadge'
@@ -113,7 +113,7 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Faixa tipográfica gigante */}
+      {/* Faixa institucional na base */}
       <motion.div
         variants={fadeUp}
         initial="hidden"
@@ -121,7 +121,7 @@ export default function Hero() {
         custom={0.6}
         className="relative z-10 mt-6"
       >
-        <HeroMarquee />
+        <HeroBottomRibbon />
       </motion.div>
     </section>
   )

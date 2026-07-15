@@ -4,21 +4,14 @@ import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion
 /**
  * Retrato principal do Hero (meio-corpo, editorial).
  *
- * Enquadramento: o asset deve ser um retrato com fundo transparente já
- * "aproveitado" (sem muita margem transparente). A geração via
- * scripts/optimize-images.mjs aplica trim() para remover o vazio ao redor,
- * então aqui basta exibir a figura inteira ancorada na base — sem crop de CSS
- * e sem distorção (object-contain).
+ * Asset gerado por scripts/optimize-images.mjs (trim + otimização) a partir de
+ * design-assets/nadson-hero.png → /images/nadson-hero.{webp,png} (535x1100).
+ * Exibido inteiro, ancorado à base, sem crop de CSS e sem distorção.
  *
- * Assets esperados (gere com `npm run images` a partir de
- * design-assets/nadson-hero.png):
- *   /images/nadson-hero.webp  (principal)
- *   /images/nadson-hero.png   (fallback)
- * Enquanto o arquivo novo não existir, cai no retrato atual automaticamente.
+ * Profundidade: halo dourado radial + anel fino atrás da figura (sutil, sem
+ * neon) e sombra de chão. Sempre atrás da imagem (z-10).
  */
-// Cadeia de fallback: novo WebP → novo PNG → retrato atual (enquanto o novo
-// arquivo não for adicionado). onError avança para o próximo candidato.
-const SOURCES = ['/images/nadson-hero.webp', '/images/nadson-hero.png', '/images/nadson-hero-768.png']
+const SOURCES = ['/images/nadson-hero.webp', '/images/nadson-hero.png']
 
 export default function HeroPortrait({ scrollRef }) {
   const reduce = useReducedMotion()
@@ -37,21 +30,33 @@ export default function HeroPortrait({ scrollRef }) {
       transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1], delay: 0.15 }}
       className="relative flex h-full w-full items-end justify-center lg:justify-end"
     >
-      {/* Sombra de chão — aterra a figura sem glow */}
+      {/* Halo radial dourado — profundidade, sem neon */}
       <div
         aria-hidden="true"
-        className="absolute bottom-[4%] left-1/2 h-[10%] w-[62%] -translate-x-1/2 rounded-[999px] bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.55),transparent_70%)] blur-xl lg:left-auto lg:right-[6%] lg:translate-x-0"
+        className="absolute bottom-[22%] left-1/2 h-[58%] w-[88%] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(217,164,65,0.16),transparent_62%)] blur-3xl lg:left-auto lg:right-[2%] lg:w-[74%] lg:translate-x-0"
+      />
+
+      {/* Anel fino atrás da figura */}
+      <div
+        aria-hidden="true"
+        className="absolute bottom-[24%] left-1/2 aspect-square w-[82%] max-w-[440px] -translate-x-1/2 rounded-full border border-[rgba(217,164,65,0.15)] lg:left-auto lg:right-[5%] lg:w-[68%] lg:translate-x-0"
+      />
+
+      {/* Sombra de chão — aterra a figura */}
+      <div
+        aria-hidden="true"
+        className="absolute bottom-[3%] left-1/2 h-[9%] w-[60%] -translate-x-1/2 rounded-[999px] bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.6),transparent_70%)] blur-xl lg:left-auto lg:right-[8%] lg:translate-x-0"
       />
 
       <img
         src={SOURCES[idx]}
         onError={() => setIdx(i => Math.min(i + 1, SOURCES.length - 1))}
-        width="760"
-        height="1040"
+        width="535"
+        height="1100"
         alt="Nadson Fernandes, Analista de Sistemas e Integrações"
         fetchPriority="high"
         decoding="async"
-        className="relative z-10 h-auto w-auto max-w-full object-contain object-bottom drop-shadow-[0_22px_38px_rgba(0,0,0,0.45)] max-h-[64vh] sm:max-h-[70vh] lg:max-h-[76vh]"
+        className="relative z-10 h-auto w-auto max-w-full object-contain object-bottom drop-shadow-[0_22px_40px_rgba(0,0,0,0.5)] max-h-[62vh] sm:max-h-[70vh] lg:max-h-[78vh]"
       />
 
       {/* Feather inferior: integra a base ao fundo do Hero */}

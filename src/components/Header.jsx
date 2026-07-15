@@ -77,28 +77,46 @@ export default function Header() {
         }}
       >
         <div className="mx-auto flex h-16 max-w-[1500px] items-center justify-between px-6 md:px-10">
-          {/* Marca / copyright */}
+          {/* Marca / monograma */}
           <a
             href="#home"
             onClick={closeMenu}
-            className="font-display text-sm font-medium tracking-tight text-[var(--text)] transition-colors hover:text-[var(--accent)]"
+            aria-label="Nadson Fernandes — início"
+            className="group flex items-center gap-2.5"
           >
-            <span className="text-[var(--accent)]">©</span> {profile.name}
+            <svg width="22" height="22" viewBox="0 0 512 512" aria-hidden="true" className="flex-shrink-0">
+              <path
+                d="M160 362 V150 L352 362 V150"
+                fill="none"
+                stroke="var(--accent)"
+                strokeWidth="76"
+                strokeLinejoin="bevel"
+              />
+            </svg>
+            <span className="font-display text-sm font-medium tracking-tight text-[var(--text)] transition-colors group-hover:text-[var(--accent)]">
+              {profile.name}
+            </span>
           </a>
 
           {/* Navegação desktop */}
-          <nav aria-label="Principal" className="hidden items-center gap-8 md:flex">
-            {navLinks.map(link => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="group relative text-sm font-medium text-[var(--muted)] transition-colors duration-200 hover:text-[var(--text)]"
-              >
-                {link.label}
-                <span className="absolute -bottom-1 left-0 h-px w-0 bg-[var(--accent)] transition-all duration-300 group-hover:w-full" />
-              </a>
-            ))}
-          </nav>
+          <div className="hidden items-center gap-8 md:flex">
+            <nav aria-label="Principal" className="flex items-center gap-8">
+              {navLinks.map(link => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  className="group relative text-sm font-medium text-[var(--muted)] transition-colors duration-200 hover:text-[var(--text)]"
+                >
+                  {link.label}
+                  <span className="absolute -bottom-1 left-0 h-px w-0 bg-[var(--accent)] transition-all duration-300 group-hover:w-full" />
+                </a>
+              ))}
+            </nav>
+            <span
+              aria-hidden="true"
+              className="h-1.5 w-1.5 rounded-full bg-[var(--accent)] shadow-[0_0_8px_rgba(217,164,65,0.6)]"
+            />
+          </div>
 
           {/* Botão do menu mobile */}
           <button

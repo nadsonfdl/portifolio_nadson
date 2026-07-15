@@ -24,6 +24,16 @@ export const navLinks = [
   { label: 'Contato', href: '#contact' },
 ]
 
+// Faixa institucional na base do Hero — sequência curta, não repetitiva.
+export const heroSpecialties = [
+  'Sistemas',
+  'Integrações',
+  'Automação',
+  'IA',
+  'APIs REST',
+  'Banco de Dados',
+]
+
 export const aboutContent = {
   eyebrow: 'Sobre',
   title: 'Tecnologia aplicada à operação real',
