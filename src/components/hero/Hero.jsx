@@ -24,7 +24,7 @@ export default function Hero() {
     <section
       id="home"
       ref={sectionRef}
-      className="relative flex min-h-[100svh] flex-col overflow-hidden bg-[var(--bg)] pt-20 md:pt-24"
+      className="relative flex min-h-[100svh] flex-col overflow-hidden bg-[var(--bg)] pt-20 md:pt-20"
     >
       {/* Fundo: vinheta discreta, sem grid neon */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
@@ -51,7 +51,7 @@ export default function Hero() {
               initial="hidden"
               animate="show"
               custom={0.85}
-              className="mb-6 flex items-center gap-4 lg:mb-8"
+              className="mb-5 flex items-center gap-4 lg:mb-6"
             >
               <span className="eyebrow">Foco</span>
               <span className="h-px w-12 bg-[rgba(217,164,65,0.55)]" aria-hidden="true" />
@@ -74,13 +74,13 @@ export default function Hero() {
               initial="hidden"
               animate="show"
               custom={1.08}
-              className="mt-6 max-w-md text-base leading-relaxed text-[var(--muted)] md:text-lg"
+              className="mt-5 max-w-md text-base leading-relaxed text-[var(--muted)] md:text-lg"
             >
               {profile.heroSecondary}
             </motion.p>
 
             <motion.div variants={fadeUp} initial="hidden" animate="show" custom={1.2}>
-              <HeroActions className="mt-8" />
+              <HeroActions className="mt-7" />
             </motion.div>
 
             <motion.div
@@ -88,7 +88,7 @@ export default function Hero() {
               initial="hidden"
               animate="show"
               custom={1.32}
-              className="mt-8 flex items-center gap-6 lg:mt-10"
+              className="mt-7 flex items-center gap-6 lg:mt-8"
             >
               <LocationBadge />
 
@@ -116,7 +116,7 @@ export default function Hero() {
         initial="hidden"
         animate="show"
         custom={0.6}
-        className="relative z-10 mt-6"
+        className="relative z-10 mt-4"
       >
         <HeroBottomRibbon />
       </motion.div>
