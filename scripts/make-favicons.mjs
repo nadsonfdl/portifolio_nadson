@@ -1,14 +1,13 @@
 /**
- * Gera os PNGs do favicon/monograma a partir de public/favicon.svg.
+ * Gera os PNGs do favicon a partir do monograma da marca (public/favicon.png).
  * Rode:  npm run favicons
  */
 import sharp from 'sharp'
-import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 
 const root = path.dirname(fileURLToPath(new URL('.', import.meta.url)))
-const svg = readFileSync(path.join(root, 'public/favicon.svg'))
+const source = path.join(root, 'public/favicon.png')
 
 const targets = [
   { file: 'favicon-16x16.png', size: 16 },
@@ -19,8 +18,8 @@ const targets = [
 ]
 
 for (const { file, size } of targets) {
-  await sharp(svg, { density: 384 })
-    .resize(size, size)
+  await sharp(source)
+    .resize(size, size, { fit: 'cover' })
     .png()
     .toFile(path.join(root, 'public', file))
   console.log(`[favicons] ${file} (${size}x${size})`)
