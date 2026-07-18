@@ -220,7 +220,14 @@ export const caseStudies = {
   },
 }
 
-// Seleção curada (anonimizada). Reduzida do conjunto original de avaliações reais.
+// Contexto real: avaliações de clientes no atendimento de suporte via Chatwoot.
+export const testimonialsMeta = {
+  source: 'Avaliações reais no atendimento de suporte via Chatwoot',
+  rating: '4,66/5',
+  total: '+200 avaliações',
+}
+
+// Seleção de avaliações reais (anonimizadas) do atendimento via Chatwoot.
 export const selectedTestimonials = [
   {
     quote:
@@ -238,6 +245,31 @@ export const selectedTestimonials = [
     quote: 'Fizemos treinamento e foi excelente. Domínio do assunto e ótima didática.',
     author: 'Cliente atendido',
     context: 'Conhecimento técnico',
+  },
+  {
+    quote: 'Sempre que preciso de suporte, ele resolve.',
+    author: 'Cliente atendido',
+    context: 'Confiabilidade',
+  },
+  {
+    quote: 'Atendimento de excelência: dedicação e eficiência total.',
+    author: 'Cliente atendido',
+    context: 'Excelência',
+  },
+  {
+    quote: 'Muito ágil no atendimento. Nota 10.',
+    author: 'Cliente atendido',
+    context: 'Agilidade',
+  },
+  {
+    quote: 'Profissional excelente e muito competente.',
+    author: 'Cliente atendido',
+    context: 'Competência',
+  },
+  {
+    quote: 'Me auxilia com eficiência, muito atencioso e paciente.',
+    author: 'Cliente atendido',
+    context: 'Atendimento',
   },
 ]
 
