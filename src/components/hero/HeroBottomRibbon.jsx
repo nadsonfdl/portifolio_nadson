@@ -13,11 +13,11 @@ export default function HeroBottomRibbon() {
       {/* Linha dourada fina com brilho central */}
       <div
         aria-hidden="true"
-        className="h-px w-full bg-[linear-gradient(90deg,transparent,rgba(217,164,65,0.45),transparent)]"
+        className="h-px w-full bg-[linear-gradient(90deg,transparent,var(--gold-line),transparent)]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 -top-8 mx-auto h-16 w-2/3 bg-[radial-gradient(ellipse_at_center,rgba(217,164,65,0.10),transparent_70%)] blur-lg"
+        className="pointer-events-none absolute inset-x-0 -top-8 mx-auto h-16 w-2/3 bg-[radial-gradient(ellipse_at_center,var(--gold-line-glow),transparent_70%)] blur-lg"
       />
 
       <div className="mx-auto flex max-w-[1500px] flex-col items-center justify-center gap-3 px-6 py-4 md:flex-row md:gap-7 md:px-10">
@@ -37,7 +37,7 @@ export default function HeroBottomRibbon() {
           {heroSpecialties.map((item, i) => (
             <li key={item} className="flex items-center gap-x-5 md:gap-x-7">
               {i > 0 && (
-                <span className="h-1 w-1 rounded-full bg-[rgba(217,164,65,0.55)]" aria-hidden="true" />
+                <span className="h-1 w-1 rounded-full bg-[var(--gold-line-strong)]" aria-hidden="true" />
               )}
               <span className="text-sm font-medium tracking-wide text-[var(--muted)]">
                 {item}

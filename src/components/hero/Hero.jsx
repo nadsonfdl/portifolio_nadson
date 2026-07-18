@@ -28,8 +28,8 @@ export default function Hero() {
     >
       {/* Fundo: vinheta discreta, sem grid neon */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-0 bg-[radial-gradient(120%_80%_at_72%_-5%,rgba(217,164,65,0.08),transparent_58%)]" />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_60%,rgba(0,0,0,0.5))]" />
+        <div className="absolute inset-0 bg-[radial-gradient(120%_80%_at_72%_-5%,var(--hero-glow),transparent_58%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_60%,var(--hero-vignette))]" />
       </div>
 
       {/* Partículas douradas — camada de fundo, atrás do conteúdo */}
@@ -54,7 +54,7 @@ export default function Hero() {
               className="mb-5 flex items-center gap-4 lg:mb-6"
             >
               <span className="eyebrow">Foco</span>
-              <span className="h-px w-12 bg-[rgba(217,164,65,0.55)]" aria-hidden="true" />
+              <span className="h-px w-12 bg-[var(--gold-line-strong)]" aria-hidden="true" />
             </motion.div>
 
             {/* Headline principal (h1) */}

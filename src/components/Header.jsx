@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { navLinks, profile } from '../data/portfolio'
+import ThemeToggle from './ThemeToggle'
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -71,7 +72,7 @@ export default function Header() {
         transition={{ delay: 0.4, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         className="fixed inset-x-0 top-0 z-[100] transition-colors duration-500"
         style={{
-          background: scrolled ? 'rgba(10,10,10,0.72)' : 'transparent',
+          background: scrolled ? 'var(--header-bg)' : 'transparent',
           backdropFilter: scrolled ? 'blur(14px)' : 'none',
           borderBottom: scrolled ? '1px solid var(--line)' : '1px solid transparent',
         }}
@@ -87,9 +88,9 @@ export default function Header() {
             <svg width="31" height="31" viewBox="0 0 512 512" aria-hidden="true" className="flex-shrink-0">
               <defs>
                 <linearGradient id="goldN" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stopColor="#b07d22" />
-                  <stop offset="45%" stopColor="#fff1c9" />
-                  <stop offset="100%" stopColor="#c0902f" />
+                  <stop offset="0%" stopColor="var(--gold-a)" />
+                  <stop offset="45%" stopColor="var(--gold-c)" />
+                  <stop offset="100%" stopColor="var(--gold-a)" />
                 </linearGradient>
               </defs>
               <path
@@ -105,8 +106,9 @@ export default function Header() {
             </span>
           </a>
 
-          {/* Navegação desktop */}
-          <div className="hidden items-center gap-8 md:flex">
+          <div className="flex items-center gap-3 md:gap-5">
+            {/* Navegação desktop */}
+            <div className="hidden items-center gap-8 md:flex">
             <nav aria-label="Principal" className="flex items-center gap-8">
               {navLinks.map(link => (
                 <a
@@ -121,11 +123,13 @@ export default function Header() {
             </nav>
             <span
               aria-hidden="true"
-              className="h-1.5 w-1.5 rounded-full bg-[var(--accent)] shadow-[0_0_8px_rgba(217,164,65,0.6)]"
+              className="h-1.5 w-1.5 rounded-full bg-[var(--accent)] shadow-[0_0_8px_var(--gold-glow)]"
             />
           </div>
 
-          {/* Botão do menu mobile */}
+            <ThemeToggle className="flex-shrink-0" />
+
+            {/* Botão do menu mobile */}
           <button
             ref={toggleRef}
             onClick={() => setMenuOpen(value => !value)}
@@ -150,6 +154,7 @@ export default function Header() {
               className="block h-0.5 w-5 bg-[var(--text)]"
             />
           </button>
+          </div>
         </div>
       </motion.header>
 

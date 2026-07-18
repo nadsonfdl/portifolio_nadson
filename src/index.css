@@ -35,6 +35,29 @@
     --dur-slow: 0.7s;
     --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 
+    /* ---- Ouro (stops metálicos) e efeitos temáveis (ESCURO = atual) ---- */
+    --gold-a: #cf9d3f;
+    --gold-b: #e8c46a;
+    --gold-c: #fff1c9;
+    --gold-t-a: #bd8c30;
+    --gold-t-b: #e6bf5f;
+    --gold-t-c: #fff1c9;
+    --halo: rgba(217, 164, 65, 0.15);
+    --ring: rgba(217, 164, 65, 0.09);
+    --particle: rgba(217, 164, 65, 0.9);
+    --particle-glow: rgba(217, 164, 65, 0.35);
+    --gold-line: rgba(217, 164, 65, 0.45);
+    --gold-line-strong: rgba(217, 164, 65, 0.55);
+    --gold-line-glow: rgba(217, 164, 65, 0.1);
+    --gold-glow: rgba(217, 164, 65, 0.6);
+    --hero-glow: rgba(217, 164, 65, 0.08);
+    --hero-vignette: rgba(0, 0, 0, 0.5);
+    --header-bg: rgba(10, 10, 10, 0.72);
+    --portrait-shadow: rgba(0, 0, 0, 0.6);
+    --portrait-drop: rgba(0, 0, 0, 0.5);
+    --grain: rgba(255, 255, 255, 0.018);
+    --meta-theme: #080806;
+
     /* ---- Aliases retrocompatíveis (componentes antigos) ---- */
     --color-bg: var(--bg);
     --color-bg-card: var(--surface);
@@ -47,6 +70,55 @@
     --color-sub: var(--faint);
     --color-disable: rgba(255, 255, 255, 0.22);
     --color-border: var(--line);
+  }
+
+  /* ================= TEMA CLARO (editorial off-white/grafite/dourado) ============= */
+  :root[data-theme='light'] {
+    --bg: #f5f2eb;
+    --bg-elev: #ffffff;
+    --surface: #ffffff;
+    --surface-base: #f5f2eb;
+    --surface-graphite: #efece4;
+    --surface-warm: #ece6da;
+
+    --line: rgba(23, 22, 20, 0.12);
+    --line-strong: rgba(23, 22, 20, 0.2);
+
+    --text: #171614;
+    --muted: #5f5b54;        /* AA: 6.0:1 */
+    --faint: #676157;        /* AA: 5.5:1 (escurecido p/ acessibilidade) */
+
+    --accent: #95651c;       /* dourado queimado (AA 4.5:1 p/ texto pequeno) */
+    --accent-soft: #7d5416;  /* hover mais escuro */
+    --accent-deep: #6e4a13;
+    --ink: #1b1a17;          /* texto sobre o dourado (grafite) */
+
+    /* Ouro metálico (botões) — texto escuro sobre ouro (contraste alto) */
+    --gold-a: #b07d22;
+    --gold-b: #d0a03f;
+    --gold-c: #ecd08a;
+    /* Ouro para TEXTO — tons escuros p/ manter AA mesmo no ponto claro do reflexo */
+    --gold-t-a: #6e4a13;
+    --gold-t-b: #7f5a1b;
+    --gold-t-c: #886120;
+
+    --halo: rgba(185, 133, 47, 0.16);
+    --ring: rgba(149, 101, 28, 0.22);
+    --particle: rgba(149, 101, 28, 0.42);
+    --particle-glow: rgba(185, 133, 47, 0.18);
+    --gold-line: rgba(185, 133, 47, 0.4);
+    --gold-line-strong: rgba(149, 101, 28, 0.55);
+    --gold-line-glow: rgba(185, 133, 47, 0.12);
+    --gold-glow: rgba(185, 133, 47, 0.35);
+    --hero-glow: rgba(185, 133, 47, 0.06);
+    --hero-vignette: rgba(23, 22, 20, 0.05);
+    --header-bg: rgba(245, 242, 235, 0.8);
+    --portrait-shadow: rgba(23, 22, 20, 0.16);
+    --portrait-drop: rgba(23, 22, 20, 0.16);
+    --grain: rgba(23, 22, 20, 0.02);
+    --meta-theme: #f5f2eb;
+
+    --color-disable: rgba(23, 22, 20, 0.25);
   }
 
   * {
@@ -155,11 +227,11 @@
 .gold-text {
   background-image: linear-gradient(
     100deg,
-    #bd8c30 0%,
-    #e6bf5f 30%,
-    #fff1c9 50%,
-    #e6bf5f 70%,
-    #bd8c30 100%
+    var(--gold-t-a) 0%,
+    var(--gold-t-b) 30%,
+    var(--gold-t-c) 50%,
+    var(--gold-t-b) 70%,
+    var(--gold-t-a) 100%
   );
   background-size: 200% auto;
   -webkit-background-clip: text;
@@ -173,11 +245,11 @@
 .gold-metal {
   background-image: linear-gradient(
     100deg,
-    #cf9d3f 0%,
-    #e8c46a 30%,
-    #fff1c9 50%,
-    #e8c46a 70%,
-    #cf9d3f 100%
+    var(--gold-a) 0%,
+    var(--gold-b) 30%,
+    var(--gold-c) 50%,
+    var(--gold-b) 70%,
+    var(--gold-a) 100%
   );
   background-size: 200% auto;
   color: var(--ink);
@@ -196,11 +268,11 @@
   text-transform: uppercase;
   background-image: linear-gradient(
     100deg,
-    #bd8c30 0%,
-    #e6bf5f 30%,
-    #fff1c9 50%,
-    #e6bf5f 70%,
-    #bd8c30 100%
+    var(--gold-t-a) 0%,
+    var(--gold-t-b) 30%,
+    var(--gold-t-c) 50%,
+    var(--gold-t-b) 70%,
+    var(--gold-t-a) 100%
   );
   background-size: 200% auto;
   -webkit-background-clip: text;
@@ -237,8 +309,22 @@
 
 /* Textura sutil (grão) para seções de contraste */
 .grain-soft {
-  background-image: radial-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+  background-image: radial-gradient(var(--grain) 1px, transparent 1px);
   background-size: 3px 3px;
+}
+
+/* ---- Transição suave APENAS durante a troca de tema ---- */
+.theme-transition,
+.theme-transition *,
+.theme-transition *::before,
+.theme-transition *::after {
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    fill 0.25s ease,
+    stroke 0.25s ease,
+    box-shadow 0.25s ease !important;
 }
 
 /* ---- Partículas douradas do Hero (drift lento + leve variação de brilho) ---- */

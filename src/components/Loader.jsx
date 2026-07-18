@@ -31,7 +31,7 @@ export default function Loader({ onComplete }) {
           exit={{ opacity: 0, y: -20 }}
           transition={{ duration: 0.6, ease: [0.76, 0, 0.24, 1] }}
           className="fixed inset-0 z-[9999] flex flex-col items-center justify-center"
-          style={{ background: '#050505' }}
+          style={{ background: 'var(--bg)' }}
         >
           {/* Cross lines */}
           <motion.div
@@ -41,9 +41,9 @@ export default function Loader({ onComplete }) {
             className="absolute inset-0 pointer-events-none"
           >
             <div className="absolute top-1/2 left-0 right-0 h-px -translate-y-1/2"
-              style={{ background: 'rgba(255,255,255,0.04)' }} />
+              style={{ background: 'var(--line)' }} />
             <div className="absolute left-1/2 top-0 bottom-0 w-px -translate-x-1/2"
-              style={{ background: 'rgba(255,255,255,0.04)' }} />
+              style={{ background: 'var(--line)' }} />
           </motion.div>
 
           {/* Content */}

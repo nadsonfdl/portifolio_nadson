@@ -16,7 +16,7 @@ function ProjectVisual({ project }) {
 
   return (
     <div className="relative aspect-[16/10] overflow-hidden rounded-[var(--radius-md)] border border-[var(--line)] bg-[var(--surface-graphite)]">
-      <div className="absolute inset-0 bg-[radial-gradient(120%_120%_at_15%_0%,rgba(217,164,65,0.10),transparent_55%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(120%_120%_at_15%_0%,var(--gold-line-glow),transparent_55%)]" />
       {showImg && (
         <img
           src={`/images/projects/${project.id}.webp`}
