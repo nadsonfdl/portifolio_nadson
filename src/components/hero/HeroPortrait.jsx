@@ -33,19 +33,19 @@ export default function HeroPortrait({ scrollRef }) {
       {/* Halo radial dourado difuso — profundidade orgânica, sem neon */}
       <div
         aria-hidden="true"
-        className="absolute bottom-[20%] left-1/2 h-[66%] w-[96%] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(217,164,65,0.15),transparent_60%)] blur-[80px] lg:left-auto lg:right-[4%] lg:w-[80%] lg:translate-x-0"
+        className="absolute bottom-[20%] left-1/2 h-[66%] w-[96%] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(217,164,65,0.15),transparent_60%)] blur-[80px] lg:left-auto lg:right-[-8%] lg:w-[64%] lg:translate-x-0"
       />
 
       {/* Anel fino — muito sutil e com bordas suavizadas (sem "círculo artificial") */}
       <div
         aria-hidden="true"
-        className="absolute bottom-[26%] left-1/2 aspect-square w-[90%] max-w-[500px] -translate-x-1/2 rounded-full border border-[rgba(217,164,65,0.09)] [mask-image:linear-gradient(to_bottom,transparent,#000_32%,#000_70%,transparent)] lg:left-auto lg:right-[3%] lg:w-[74%] lg:translate-x-0"
+        className="absolute bottom-[26%] left-1/2 aspect-square w-[90%] max-w-[560px] -translate-x-1/2 rounded-full border border-[rgba(217,164,65,0.09)] [mask-image:linear-gradient(to_bottom,transparent,#000_32%,#000_70%,transparent)] lg:left-auto lg:right-[-7%] lg:w-[62%] lg:translate-x-0"
       />
 
       {/* Sombra de chão — aterra a figura */}
       <div
         aria-hidden="true"
-        className="absolute bottom-[2%] left-1/2 h-[8%] w-[58%] -translate-x-1/2 rounded-[999px] bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.6),transparent_72%)] blur-xl lg:left-auto lg:right-[10%] lg:translate-x-0"
+        className="absolute bottom-[2%] left-1/2 h-[8%] w-[58%] -translate-x-1/2 rounded-[999px] bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.6),transparent_72%)] blur-xl lg:left-auto lg:right-[-2%] lg:w-[52%] lg:translate-x-0"
       />
 
       <img

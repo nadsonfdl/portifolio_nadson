@@ -84,7 +84,7 @@ export default function Header() {
             aria-label="Nadson Fernandes — início"
             className="group flex items-center gap-3"
           >
-            <svg width="25" height="25" viewBox="0 0 512 512" aria-hidden="true" className="flex-shrink-0">
+            <svg width="31" height="31" viewBox="0 0 512 512" aria-hidden="true" className="flex-shrink-0">
               <defs>
                 <linearGradient id="goldN" x1="0" y1="0" x2="1" y2="1">
                   <stop offset="0%" stopColor="#b07d22" />
@@ -100,7 +100,7 @@ export default function Header() {
                 strokeLinejoin="bevel"
               />
             </svg>
-            <span className="font-display text-sm font-medium tracking-tight text-[var(--text)] transition-colors group-hover:text-[var(--accent)]">
+            <span className="font-display text-base font-semibold tracking-tight text-[var(--text)] transition-colors group-hover:text-[var(--accent)] md:text-[17px]">
               {profile.name}
             </span>
           </a>
