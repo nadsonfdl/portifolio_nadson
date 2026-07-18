@@ -48,16 +48,20 @@ export default function HeroPortrait({ scrollRef }) {
         className="absolute bottom-[2%] left-1/2 h-[8%] w-[58%] -translate-x-1/2 rounded-[999px] bg-[radial-gradient(ellipse_at_center,var(--portrait-shadow),transparent_72%)] blur-xl lg:left-auto lg:right-[-2%] lg:w-[52%] lg:translate-x-0"
       />
 
-      <img
-        src={SOURCES[idx]}
-        onError={() => setIdx(i => Math.min(i + 1, SOURCES.length - 1))}
-        width="535"
-        height="1100"
-        alt="Nadson Fernandes, Analista de Sistemas e Integrações"
-        fetchPriority="high"
-        decoding="async"
-        className="hero-portrait-mask relative z-10 h-auto w-auto max-w-full object-contain object-bottom drop-shadow-[0_24px_44px_var(--portrait-drop)] max-h-[58vh] sm:max-h-[64vh] lg:max-h-[72vh]"
-      />
+      {/* drop-shadow no WRAPPER e mask na IMG (elementos distintos) — evita o
+          bug de mask + drop-shadow no mesmo elemento, que renderiza um retângulo. */}
+      <div className="relative z-10 flex drop-shadow-[0_24px_40px_var(--portrait-drop)]">
+        <img
+          src={SOURCES[idx]}
+          onError={() => setIdx(i => Math.min(i + 1, SOURCES.length - 1))}
+          width="535"
+          height="1100"
+          alt="Nadson Fernandes, Analista de Sistemas e Integrações"
+          fetchPriority="high"
+          decoding="async"
+          className="hero-portrait-mask block h-auto w-auto max-w-full object-contain object-bottom max-h-[58vh] sm:max-h-[64vh] lg:max-h-[72vh]"
+        />
+      </div>
     </motion.div>
   )
 }
