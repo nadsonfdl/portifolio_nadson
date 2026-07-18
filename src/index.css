@@ -344,6 +344,33 @@
   will-change: transform, opacity;
 }
 
+/* Dissolução da base da foto na PRÓPRIA imagem (transparência via máscara),
+   sem camada pintada — funciona igual em qualquer tema, sem retângulo/linha. */
+.hero-portrait-mask {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 68%,
+    rgba(0, 0, 0, 0.98) 74%,
+    rgba(0, 0, 0, 0.78) 84%,
+    rgba(0, 0, 0, 0.32) 94%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 68%,
+    rgba(0, 0, 0, 0.98) 74%,
+    rgba(0, 0, 0, 0.78) 84%,
+    rgba(0, 0, 0, 0.32) 94%,
+    transparent 100%
+  );
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+
 /* ---- Respeito a prefers-reduced-motion ---- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

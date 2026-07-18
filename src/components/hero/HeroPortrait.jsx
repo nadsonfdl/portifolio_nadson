@@ -56,13 +56,7 @@ export default function HeroPortrait({ scrollRef }) {
         alt="Nadson Fernandes, Analista de Sistemas e Integrações"
         fetchPriority="high"
         decoding="async"
-        className="relative z-10 h-auto w-auto max-w-full object-contain object-bottom drop-shadow-[0_24px_44px_var(--portrait-drop)] max-h-[58vh] sm:max-h-[64vh] lg:max-h-[72vh]"
-      />
-
-      {/* Feather inferior: integra a base ao fundo do Hero */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-20 bg-gradient-to-t from-[var(--bg)] to-transparent"
+        className="hero-portrait-mask relative z-10 h-auto w-auto max-w-full object-contain object-bottom drop-shadow-[0_24px_44px_var(--portrait-drop)] max-h-[58vh] sm:max-h-[64vh] lg:max-h-[72vh]"
       />
     </motion.div>
   )
